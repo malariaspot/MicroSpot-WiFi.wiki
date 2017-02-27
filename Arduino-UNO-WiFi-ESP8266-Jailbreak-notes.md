@@ -21,6 +21,7 @@
     * Quad flash mode (-fm qio)
     * 32 Mbit memory size, that is 4MB (--fs 32m)
 * Firmware uploaded with [igrr's esptool-ck](https://github.com/igrr/esptool-ck) doesn't work. Even emulating the very same upload conditions.
+
 ## Differences between esptool and esptool-ck. what it's actually happening.
 * Comparing both esptools, one can see a disturbing fact regarding flash mode, flash size, and flash frequency:
     * Esptool asks for these parameters when uploading to the board
