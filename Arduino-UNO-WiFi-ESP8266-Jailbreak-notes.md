@@ -14,11 +14,12 @@
 # Regarding ESP8266 firmware upload process in the Arduino UNO WiFi
 * [As arduino states in their guide](http://www.arduino.org/learning/tutorials/advanced-guides/how-to-change-the-firmware-on-an-arduino-uno-wifi), you have to upload [a script that turns the ATMEGA328P into a bridge](https://github.com/arduino-org/arduino-library-arduino-wifi/blob/master/examples/Tools/EspRecovery/EspRecovery.ino) in between the USB-to-serial converter, communicating the stream of the Serial TX and RX pins (0 and 1) and the I2C pins (A4 and A5), so the computer can communicate with the ESP8266 through USB.
 * You have to connect the board while pressing the ESP B/L button in order for this to work.
-* After all these steps are taken, binaries are uploaded into the SPI flash memory (???) by using [Espressif esptool](https://github.com/espressif/esptool), which [seems to have a variant fork](https://github.com/igrr/esptool-ck) that is the one used in PlatformIO for esp8266. Arduino instructions don't clarify this, but from the command instructed you can summarize the following settings:
+* After all these steps are taken, binaries are uploaded into the SPI flash memory (???) by using [Espressif esptool](https://github.com/espressif/esptool), which [seems to have a variant resource by iggr](https://github.com/igrr/esptool-ck) that is the one used in PlatformIO for esp8266. Arduino instructions don't clarify this, but from the command instructed you can summarize the following settings:
     * 9600 baud connection (-b 9600)
     * 80 MHz of flash frequency (-ff 80m)
     * Quad flash mode (-fm qio)
     * 32 Mbit memory size, that is 4MB (--fs 32m)
+* Firmware uploaded with [igrr's esptool](https://github.com/igrr/esptool-ck) doesn't work. Even emulating the very same upload conditions.
 
 # Regarding Arduino UNO WiFi wiring.
 * Conclusions in this sections are taken from observation of the [Arduino UNO Wifi schematic](http://download.arduino.org/products/UNOWIFI/Arduino-UNO-WiFi-V4_AF1.pdf).
