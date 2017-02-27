@@ -10,6 +10,7 @@
     * blank.bin. Which is just 0xFFs and is somehow related to userspace memory.
 * The Arduino Core firmwares are just one binary.
     * Upon inspection of the Arduino Core source code, seems like the firmware has a bootloader called "eboot" appended to the first bytes of the binary.
+    * "Eboot" is not capable of booting the esp-link firmware
 
 # Regarding ESP8266 firmware upload process in the Arduino UNO WiFi
 ## Instructions
