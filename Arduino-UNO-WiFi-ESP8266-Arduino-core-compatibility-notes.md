@@ -35,9 +35,10 @@
 * Also, there is this ESP B/L button you need to have pressed when you plug in the board for all this to work. This button grounds the SC16IS750IBS's GPIO2 pin, which seems to indicate the SC16IS750IBS to communicate it's I2C pins to it's TX and RX pins. So you have USB-to-Serial, Serial-to-I2C, and I2C-to-Serial, forcibly at 9600 baud.
 * There is an alternate upload method [in the arduino guide](http://www.arduino.org/learning/tutorials/advanced-guides/how-to-change-the-firmware-on-an-arduino-uno-wifi) that tells you to wire the TP_GPIOESP to GND, in order to use the USB-to-Serial module. What this [does](http://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf) is activate the 74LVC1G125DCKR logic converters, that connect ESP8266 UART0 pins (URXD and UTXD) to the 0 and 1 pins in the Arduino. This allows for faster baudrates, but whether the on-board USB-to-serial could be used is not specified. This TP_GPIOESP to GND connection may be necessary for ESP8266 to ATMEGA connection through Serial.
 
-# Regarding asking for help
+# Regarding ~~crying~~ asking for help
 * [Post in Arduino.org forums](http://www.arduino.org/forums/uno/arduino-uno-wifi-custom-firmware-esp8266-core-1291).
 * [Post in esp8266.com](http://www.esp8266.com/viewtopic.php?f=13&t=13919&p=0&e=0&sid=8eee9dce05e198366ea16ab26432a548).
+* [Issue in esp8266/Arduino](https://github.com/esp8266/Arduino/issues/3004)
 
 # FIRST SUCCESS WITH ESP-LINK
 * Jumping GND to TP_GPIOESP, Jeelabs ESP-link is capable of communicating the ATMEGA vía serial. at 115200 baud. This doesn't solve the custom firmware boot up issue, but gives a minimum functional checkpoint.
