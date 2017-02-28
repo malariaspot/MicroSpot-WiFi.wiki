@@ -24,7 +24,7 @@
 * Firmware uploaded with [igrr's esptool-ck](https://github.com/igrr/esptool-ck) doesn't work. Even emulating the very same upload conditions.
 
 ## Differences between esptool and esptool-ck. what it's actually happening.
-* Comparing both esptools, one can see a disturbing fact regarding flash mode, flash size, and flash frequency:
+* Comparing both esptools, one can see a curious fact regarding flash mode, flash size, and flash frequency:
     * Esptool asks for these parameters when uploading to the board
     * Esptool-ck ask for these parameters **when linking the binary**.
 * It so happens that these values are stored into the first 16 bytes of the SPI flash, and espressif's esptool writes those bytes on upload time. Flash verification against boot.bin confirms this.
