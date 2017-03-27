@@ -39,6 +39,7 @@
 * [Post in Arduino.org forums](http://www.arduino.org/forums/uno/arduino-uno-wifi-custom-firmware-esp8266-core-1291).
 * [Post in esp8266.com](http://www.esp8266.com/viewtopic.php?f=13&t=13919&p=0&e=0&sid=8eee9dce05e198366ea16ab26432a548).
 * [Issue in esp8266/Arduino](https://github.com/esp8266/Arduino/issues/3004)
+* [Issue in esp8266/Arduino about WiFi](https://github.com/esp8266/Arduino/issues/3094)
 
 # FIRST SUCCESS WITH ESP-LINK
 * Jumping GND to TP_GPIOESP, Jeelabs ESP-link is capable of communicating the ATMEGA vía serial. at 115200 baud. This doesn't solve the custom firmware boot up issue, but gives a minimum functional checkpoint.
