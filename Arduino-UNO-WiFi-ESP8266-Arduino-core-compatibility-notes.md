@@ -1,3 +1,12 @@
+# SUCCESS
+
+It turns out that the Arduino UNO WiFi is one of the few esp8266 boards that mount a 40MHz crystal instead of 26MHz, so everything timing-related didn't work: Memory reading, Serial transmission, WiFi transmission.
+
+Changing the line [48] = 1 to [48] = 0 in cores/esp8266/core_esp8266_phy.c solves the problem.
+
+There is a [pull request](https://github.com/esp8266/Arduino/pull/3025) that turns this into a -D flag, but for now the Arduino framework doesn't support 40MHz crystals unless you tamper it.
+
+
 # Regarding boot up
 * ESP8266 won't boot with any firmware made with the [Arduino ESP8266 Core](https://github.com/esp8266/Arduino)
 * However, it will boot with the [Arduino original firmware](https://github.com/arduino-org/Esp-Link) and the [upstream Jeelabs firmware](https://github.com/jeelabs/esp-link)
