@@ -4,7 +4,7 @@ It turns out that the Arduino UNO WiFi is one of the few esp8266 boards that mou
 
 Changing the line [48] = 1 to [48] = 0 in cores/esp8266/core_esp8266_phy.c solves the problem.
 
-There is a [pull request](https://github.com/esp8266/Arduino/pull/3025) that turns this into a -D flag, but for now the Arduino framework doesn't support 40MHz crystals unless you tamper it.
+There is a [pull request](https://github.com/esp8266/Arduino/pull/3025) that turns this into a -D flag, but for now the Arduino framework doesn't support 40MHz crystals unless you modify it.
 
 
 # Regarding boot up
