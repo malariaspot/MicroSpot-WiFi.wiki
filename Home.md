@@ -1,1 +1,11 @@
-Welcome to the MicroSpot-WiFi wiki!
+# Developer notes
+
+The current release of microspot is compiled with a tampered version of the espressif platform:
+
+https://github.com/malariaspot/platform-espressif826640
+
+it points to the "40-MHz" branch of our tampered framework, in
+
+https://github.com/malariaspot/framework-arduinoespressif8266-40MHz
+
+It points inside package.json, where it says <some URL>/40MHz.zip Please note that **it doesnt point to the master branch of the framework**
