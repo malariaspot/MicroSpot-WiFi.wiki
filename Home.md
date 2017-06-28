@@ -1,5 +1,7 @@
 # Developer notes
 
+## Compiling
+
 The current release of microspot is compiled with a tampered version of the espressif platform:
 
 https://github.com/malariaspot/platform-espressif826640
@@ -15,3 +17,11 @@ To install in platformio, run:
 ```
 pio platform install https://github.com/malariaspot/platform-espressif826640
 ```
+
+## WiFi debugging
+
+In order to debug the WiFi connection, load EspRecovery.ino into the ATMega328, and uncomment the line 
+```
+# ;build_flags = -Og -ggdb -DDEBUG_ESP_PORT=Serial
+```
+in platformio.ino
